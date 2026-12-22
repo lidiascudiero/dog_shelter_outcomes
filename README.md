@@ -8,7 +8,7 @@ The project follows the **CRISP-DM** methodology, moving from raw data explorati
 ---
 
 ## The "Behavioral" Aagle 
-> **Author's Note:** Leveraging my background in **Cognitive Neuroscience**, I approached this dataset not just as rows of data, but as "behavioral profiles." My expertise in analyzing biological neural signals allows me to treat machine and animal data as dynamic systems. In this project, I focused on how qualitative traits—such as energy levels, sociability, and temperament—translate into quantitative predictors of real-world outcomes.
+> **Author's Note:** Leveraging my background in **Cognitive Neuroscience**, I approached this dataset not just as rows of data, but as "behavioral profiles." My expertise in analyzing biological neural signals allows me to treat machine and animal data as dynamic systems. In this project, I focused on how qualitative traitssuch as energy levels, sociability, and temperament,translate into quantitative predictors of real-world outcomes.
 
 ---
 
@@ -40,32 +40,32 @@ Beyond the raw data, I engineered specific features to capture the "Behavioral S
 ##  Technical depth and methodology
 
 ### 1. Data Understanding and preparation
-* **Feature engineering:** Implemented log transformations to normalize skewed distributions (e.g., Age and Weight). 
-* **Data cleaning:** Managed missing values and inconsistent categorical labels, ensuring a robust foundation for modeling.
-* **Scaling:** Applied standard scaling to ensure feature parity for distance-based algorithms.
+* **Feature engineering:** implemented log transformations to normalize skewed distributions (e.g., Age and Weight). 
+* **Data cleaning:**mManaged missing values and inconsistent categorical labels, ensuring a robust foundation for modeling.
+* **Scaling:** applied standard scaling to ensure feature parity for distance-based algorithms.
 
 ### 2. Unsupervised learning (Clustering)
-* **Goal:** Identify latent segments within the shelter population.
-* **Models:** Evaluated **K-Means**, **Hierarchical Clustering (Ward)**, and **DBSCAN**.
-* **Result:** Successfully segmented the population into two primary clusters ($k=2$, Silhouette Score: 0.31). Analysis revealed that physical size and weight are the primary drivers of variance, helping shelters categorize space and resource allocation.
+* **Goal:** identify latent segments within the shelter population.
+* **Models:** evaluated **K-Means**, **Hierarchical Clustering (Ward)**, and **DBSCAN**.
+* **Result:** successfully segmented the population into two primary clusters ($k=2$, Silhouette Score: 0.31). Analysis revealed that physical size and weight are the primary drivers of variance, helping shelters categorize space and resource allocation.
 
 ### 3. Predictive classification
-* **Goal:** Predict the final outcome of the animal (Adoption, Transfer, etc.).
-* **Algorithms:** Compared **Random Forest**, **Decision Trees**, **KNN**, and **SVM** against a **Dummy Classifier** baseline.
-* **Performance:** The **Random Forest** model emerged as the leader with an **Accuracy of 0.73**.
-* **Imbalance Handling:** Critically analyzed the "Class 0" (negative outcomes) difficulty. Used **Precision-Recall** and **F1-Score** to ensure the model provides a realistic view of shelter challenges beyond simple accuracy.
+* **Goal:** predict the final outcome of the animal (Adoption, Transfer, etc.).
+* **Algorithms:** compared **Random Forest**, **Decision Trees**, **KNN**, and **SVM** against a **Dummy Classifier** baseline.
+* **Performance:** the **Random Forest** model emerged as the leader with an **Accuracy of 0.73**.
+* **Imbalance Handling:** critically analyzed the "Class 0" (negative outcomes) difficulty. Used **Precision-Recall** and **F1-Score** to ensure the model provides a realistic view of shelter challenges beyond simple accuracy.
 
 ### 4. Regression analysis
-* **Goal:** Predict the "Length of Stay" (LoS).
-* **Finding:** Identified a weak linear correlation ($R^2 \approx 0.06$), indicating that adoption time is influenced by non-linear external factors or missing variables. 
-* **Insight:** This honest analysis suggests that shelters should focus on categorical "risk bands" rather than precise day-counts, a crucial finding for operational planning.
+* **Goal:** predict the "Length of Stay" (LoS).
+* **Finding:** identified a weak linear correlation ($R^2 \approx 0.06$), indicating that adoption time is influenced by non-linear external factors or missing variables. 
+* **Insight:** this honest analysis suggests that shelters should focus on categorical "risk bands" rather than precise day-counts, a crucial finding for operational planning.
 
 ---
 
 ## Actionable insights for shelters
-1. **Behavioral impact:** Traits like `good_with_other_dogs` and `energy_level` are stronger predictors of outcome than many physical attributes.
-2. **Resource allocation:** Early identification of "low-probability" adoption profiles allows for early behavioral intervention or targeted marketing.
-3. **Strategic transfer:** The model identifies which animals are prime candidates for transfers between facilities to maximize adoption speed.
+1. **Behavioral impact:** traits like `good_with_other_dogs` and `energy_level` are stronger predictors of outcome than many physical attributes.
+2. **Resource allocation:** early identification of "low-probability" adoption profiles allows for early behavioral intervention or targeted marketing.
+3. **Strategic transfer:** the model identifies which animals are prime candidates for transfers between facilities to maximize adoption speed.
 
 ---
 
