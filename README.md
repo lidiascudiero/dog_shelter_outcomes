@@ -7,8 +7,8 @@ The project follows the **CRISP-DM** methodology, moving from raw data explorati
 
 ---
 
-## The "Behavioral" Aagle 
-> **Author's Note:** Leveraging my background in **Cognitive Neuroscience**, I approached this dataset not just as rows of data, but as "behavioral profiles." My expertise in analyzing biological neural signals allows me to treat machine and animal data as dynamic systems. In this project, I focused on how qualitative traitssuch as energy levels, sociability, and temperament,translate into quantitative predictors of real-world outcomes.
+## The "Behavioral"angle
+> **Author's Note:** Leveraging my background in **Cognitive Neuroscience**, I approached this dataset not just as rows of data, but as "behavioral profiles." My expertise in analyzing biological neural signals allows me to treat machine and animal data as dynamic systems. In this project, I focused on how qualitative traitssuch as energy levels, sociability, and temperament, translate into quantitative predictors of real-world outcomes.
 
 ---
 
